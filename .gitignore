@@ -1,0 +1,49 @@
+
+## 🔒 .gitignore
+
+```gitignore
+# Environnements virtuels
+venv/
+venv311/
+env/
+.venv/
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ChromaDB / données
+chroma_db/
+*.sqlite3
+
+# Fichiers temporaires
+tmp_*
+*.tmp
+
+# Frontend (Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Résultats d'évaluation (optionnel - tu peux retirer cette ligne si tu veux les versionner)
+eval/eval_results.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
